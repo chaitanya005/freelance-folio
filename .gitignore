@@ -1,0 +1,23 @@
+# Dependencies / tooling
+node_modules/
+.pnp.*
+.yarn/*
+
+# Build outputs
+dist/
+build/
+out/
+.vercel/
+.netlify/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*

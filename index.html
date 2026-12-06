@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <script>
+    document.documentElement.classList.add("js");
+  </script>
+  <title>Chaitanya Muvvala — Freelance Portfolio</title>
+  <meta name="description"
+    content="Wild animated freelance portfolio of Chaitanya Muvvala, Software Engineer — FactSet production web work, Returns-Policy Assistant, Basketo, Spontstore, Exploiting Podcast, FitBox, Movie Carousel and Aarogya ID." />
+  <meta name="author" content="Chaitanya Muvvala" />
+  <meta property="og:title" content="Chaitanya Muvvala — Freelance Portfolio" />
+  <meta property="og:description"
+    content="Software Engineer — React, Vue, TypeScript, Node.js, and AI. The wild animated freelance version: same content, crazy animations." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <div id="progress" aria-hidden="true"></div>
+  <div id="glow" aria-hidden="true"></div>
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+  <div class="blob b3" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#top"><span class="spin">C</span>Chaitanya Muvvala<em>.</em></a>
+      <nav class="topnav" aria-label="Page sections">
+        <a href="#work">Work</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a
+          href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"
+        title="Switch to dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: none">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
+        <span class="theme-toggle-text">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="hero" id="top">
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <div class="stickers" aria-hidden="true">
+      <span class="sticker s1">⚡ 5 yrs in production</span>
+      <span class="sticker s2">🤖 LoRA · Qwen3-8B</span>
+      <span class="sticker s3">🏆 2 hackathon wins</span>
+    </div>
+    <div class="wrap hero-in">
+      <span class="hero-tag"><span class="dot"></span> Open to work · London, UK</span>
+      <h1 id="hero-name">
+        Chaitanya<br />Muvvala<span class="accent">.</span>
+      </h1>
+      <p class="hero-role">
+        <span class="pill-role"><span id="typer">Software Engineer</span><span class="caret"
+            aria-hidden="true"></span></span>
+      </p>
+      <p class="hero-lede">
+        I build web apps and AI-powered products. I have
+        <strong>five years of production experience</strong>, most recently as
+        a <strong>Software Engineer III at FactSet</strong>. Now I am studying
+        an <strong>MSc in AI and Robotics</strong> and building AI projects of
+        my own.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-solid magnetic" href="https://github.com/chaitanya005" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.27.35.66 1.05 0 1.07-.01 2.42 0 1.09.01 1.09 2.16 0 1.55.01 1.05.7 1.16A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+          </svg>
+          GitHub
+        </a>
+        <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/chaitanyamuvvala" target="_blank"
+          rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z" />
+          </svg>
+          LinkedIn
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat rv zoom">
+          <b><em data-count="5">0</em> yrs</b><span>Production experience</span>
+        </div>
+        <div class="stat rv zoom rv-d1">
+          <b><em data-count="30">0</em>%</b><span>Bundle size cut at FactSet</span>
+        </div>
+        <div class="stat rv zoom rv-d2">
+          <b>&lt;<em data-count="3">0</em>s</b><span>Page load after my work</span>
+        </div>
+        <div class="stat rv zoom rv-d3">
+          <b><em data-count="7">0</em></b><span>Projects in this freelance portfolio</span>
+        </div>
+      </div>
+      <div class="summary rv from-left">
+        <span class="k">Professional summary</span>
+        <p>
+          Software Engineer with five years of production experience in
+          financial services, AI and fintech. Strong in TypeScript, JavaScript
+          and Node.js. Now I am building AI systems hands-on during my MSc in
+          AI and Robotics. That includes LLM fine-tuning, and building my own
+          AI and web projects.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="ticker">
+      <span>TypeScript <i>✦</i></span><span>React <i>✦</i></span><span>Vue 3 <i>✦</i></span><span>Node.js
+        <i>✦</i></span><span>LoRA Fine-tuning <i>✦</i></span><span>Redis <i>✦</i></span><span>Next.js
+        <i>✦</i></span><span>AI Products <i>✦</i></span>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section id="work">
+      <div class="sec-head rv">
+        <span class="sec-num">01</span>
+        <h2>Production work</h2>
+      </div>
+      <p class="sec-lede rv">
+        My main work is at FactSet. It is production web work, used by real
+        users every day.
+      </p>
+      <article class="exp-card rv zoom tilt">
+        <div class="exp-top">
+          <h3>Software Engineer III</h3>
+          <span class="where">FactSet</span>
+        </div>
+        <p>
+          I built and improved financial web products. The work covered the
+          full stack: the screens users see, and the services behind them.
+        </p>
+        <div class="exp-grid">
+          <div class="exp-item">
+            <h4>Comparison Grid</h4>
+            <p>
+              A grid tool for comparing financial data side by side. Two
+              pieces of that work: I made auto-save safe when a user
+              duplicates another user's report, by changing the existing Redis
+              worker code so many processes could run at once without clashes.
+              And I cut the bundle size by 30%, so page load went below 3
+              seconds.
+            </p>
+          </div>
+          <div class="exp-item">
+            <h4>Search Intelligence</h4>
+            <p>
+              A FactSet product that explains AI answers. In Mercury Chat,
+              FactSet's chatbot, some answers carry a Search Intelligence
+              button. Click it, and a panel opens with the detail behind that
+              answer: why it was generated, its citations, and the key points
+              in the source document. My work on it was a set of UI changes in
+              the product. I also worked on the Broker Estimates back end.
+            </p>
+          </div>
+        </div>
+        <div class="tags" aria-label="Technologies used at FactSet">
+          <span class="tag">Vue 3</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span
+            class="tag">C# / .NET</span><span class="tag">Redis</span><span class="tag">PostgreSQL</span><span
+            class="tag">REST APIs</span>
+        </div>
+        <div class="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="4" y="10" width="16" height="11" rx="2" />
+            <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+          </svg>
+          <p>
+            <strong>Please note:</strong> this code belongs to FactSet. I
+            cannot share it in public. I can only describe the work in words,
+            as I have done here.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section id="projects">
+      <div class="sec-head rv">
+        <span class="sec-num">02</span>
+        <h2>Projects</h2>
+      </div>
+
+      <article class="proj rv from-left tilt">
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="pill pill-live">Newest · Nov 2026</span><span class="pill">AI · Fine-tuning</span><span
+              class="pill">GitHub only</span>
+          </div>
+          <h3>Returns-Policy Assistant</h3>
+          <p>
+            A small language model that reads a returns question and gives one
+            clear decision:
+            <strong>approve, refund, exchange, deny, or escalate</strong>. I
+            fine-tuned <strong>Qwen3-8B</strong> with <strong>LoRA</strong> in
+            Python.
+          </p>
+          <p>
+            I built a 16-question test set to check the answers. The base
+            model scored <strong>9 out of 16</strong>. After fine-tuning, the
+            score rose to <strong>12 out of 16</strong>. The hard part was the
+            edge cases: items that sit between two rules.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">LoRA</span><span class="tag">Qwen3-8B</span><span
+              class="tag">Fine-tuning</span><span class="tag">Test-set design</span>
+          </div>
+          <div class="proj-links">
+            <a class="plink" href="https://github.com/chaitanya005/returns-policy-assistant-slm" target="_blank"
+              rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.27.35.66 1.05 0 1.07-.01 2.42 0 1.09.01 1.09 2.16 0 1.55.01 1.05.7 1.16A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+              </svg>View the code</a>
+          </div>
+        </div>
+        <div class="flow rv">
+          <div class="flow-q">
+            <b>Customer:</b> “The shoes arrived damaged. I bought them 10 days
+            ago. Can I get my money back?”
+          </div>
+          <div class="chips" aria-label="The five decisions the assistant can give">
+            <span class="chip ok" style="--n: 0">Approve</span><span class="chip ok" style="--n: 1">Refund</span><span
+              class="chip warn" style="--n: 2">Exchange</span><span class="chip bad" style="--n: 3">Deny</span><span
+              class="chip warn" style="--n: 4">Escalate</span>
+          </div>
+          <div class="score">
+            <div class="score-row">
+              <span>Base model</span><span>9 / 16</span>
+            </div>
+            <div class="score-bar">
+              <div class="score-fill before"></div>
+            </div>
+          </div>
+          <div class="score">
+            <div class="score-row">
+              <span>After LoRA fine-tuning</span><span>12 / 16</span>
+            </div>
+            <div class="score-bar">
+              <div class="score-fill after"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj rv from-right tilt">
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="pill pill-live">Landing page live</span><span class="pill">Web3 · Monorepo</span><span
+              class="pill">250 commits</span>
+          </div>
+          <h3>Basketo</h3>
+          <p>
+            A web app for crypto baskets. A basket is one product that holds
+            several coins. A user can explore baskets, see what is inside each
+            one, and follow its growth.
+          </p>
+          <p>
+            The code is an <strong>Nx monorepo</strong>. It has a
+            <strong>Next.js 12</strong> web app, an
+            <strong>Express</strong> server, and
+            <strong>Hardhat</strong> smart-contract code. Below is the
+            <strong>screen recording</strong> of my own local run of the app.
+          </p>
+          <div class="tags">
+            <span class="tag">Next.js 12</span><span class="tag">React</span><span class="tag">Express</span><span
+              class="tag">Hardhat</span><span class="tag">Nx monorepo</span>
+          </div>
+          <div class="proj-links">
+            <a class="plink" href="https://basketo-portfolio.vercel.app" target="_blank" rel="noopener"><svg
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M7 17 17 7M9 7h8v8" />
+              </svg>Live landing page</a>
+            <a class="plink plink-soft" href="https://github.com/chaitanya005/basekto" target="_blank"
+              rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.27.35.66 1.05 0 1.07-.01 2.42 0 1.09.01 1.09 2.16 0 1.55.01 1.05.7 1.16A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+              </svg>View the code</a>
+          </div>
+        </div>
+        <div class="media-row">
+          <figure>
+            <div class="media-frame">
+              <video id="basketo-video" poster="assets/images/basketo-detail.png" controls muted loop playsinline
+                preload="auto"
+                aria-label="Screen recording of the Basketo app: home, create, explore, basket detail page, then the Connect Wallet step">
+                <source src="assets/videos/basketo-walkthrough.mp4" type="video/mp4" />
+                Your browser cannot play this recording. The Basketo
+                screenshots and live landing page are linked above.
+              </video>
+            </div>
+            <figcaption class="media-cap" id="basketo-cap">
+              Screen recording · plays on its own when it scrolls into view ·
+              home → create → explore → detail → connect wallet
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <div class="grid2">
+        <article class="proj mini rv from-left tilt">
+          <a class="preview shot" href="https://ecommerce-web-ruby.vercel.app" target="_blank" rel="noopener"
+            aria-label="Visit the Spontstore site"><img src="assets/images/spontstore-thumb.jpg"
+              alt="Screenshot of the Spontstore home page: the fashion hero with a model in a yellow saree and a Shop Now button"
+              loading="lazy" /></a>
+          <div class="proj-body">
+            <div class="proj-meta">
+              <span class="pill pill-live">Live</span><span class="pill">Co-founded · Real business</span>
+            </div>
+            <h3>Spontstore</h3>
+            <p>
+              A real e-commerce business I co-founded with a friend in my
+              hometown, Chirala. I was the <strong>sole developer</strong> and
+              built the whole website. My friend runs the business on the
+              ground. The store has real customers, and we have received real
+              orders.
+            </p>
+            <p>
+              1,243 active users, 11,767 home page views, and 26,603 events,
+              with average engagement of about 2 minutes 52 seconds.
+            </p>
+            <div class="proj-links">
+              <a class="plink" href="https://ecommerce-web-ruby.vercel.app" target="_blank" rel="noopener"><svg
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" />
+                </svg>Visit the site</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj mini rv from-right tilt">
+          <a class="preview shot" href="https://exploit.chat/team" target="_blank" rel="noopener"
+            aria-label="See the Exploiting Podcast team page"><img src="assets/images/exploit-thumb.jpg"
+              alt="Screenshot of the Exploiting Podcast team page: the team photos, with Chaitanya Muvvala in the centre, labelled Developer"
+              loading="lazy" /></a>
+          <div class="proj-body">
+            <div class="proj-meta">
+              <span class="pill pill-live">Live</span><span class="pill">2020</span>
+            </div>
+            <h3>Exploiting Podcast</h3>
+            <p>
+              A podcast website. People can find shows and listen to episodes.
+              The picture above is the site's team page: it lists me as
+              Developer, with my photo.
+            </p>
+            <div class="proj-links">
+              <a class="plink" href="https://exploit.chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"
+                  fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" />
+                </svg>Visit the site</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj mini rv from-left tilt">
+          <a class="preview shot" href="https://fit-box.vercel.app" target="_blank" rel="noopener"
+            aria-label="Visit the FitBox site"><img src="assets/images/fitbox-thumb.jpg"
+              alt="Screenshot of the FitBox home page: a dark hero with the headline “You don't need another fitness brand”"
+              loading="lazy" /></a>
+          <div class="proj-body">
+            <div class="proj-meta">
+              <span class="pill pill-live">Live</span><span class="pill">Freelance project · UI work</span>
+            </div>
+            <h3>FitBox</h3>
+            <p>
+              A fitness web app, and a freelance project. My work on it was
+              the UI only: I cleaned up and improved the look of the pages. I
+              did not add new functionality at that time.
+            </p>
+            <div class="proj-links">
+              <a class="plink" href="https://fit-box.vercel.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"
+                  fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" />
+                </svg>Visit the site</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj mini rv from-right tilt">
+          <a class="preview shot" href="https://movie-carousel-eight.vercel.app" target="_blank" rel="noopener"
+            aria-label="Visit the Movie Carousel site"><img src="assets/images/movie-thumb.jpg"
+              alt="Screenshot of the Movie Carousel home page: the Movieflix poster collage and the Top Rated Movies row"
+              loading="lazy" /></a>
+          <div class="proj-body">
+            <div class="proj-meta">
+              <span class="pill pill-live">Live</span><span class="pill pill-practice">Practice work · 2023</span>
+            </div>
+            <h3>Movie Carousel</h3>
+            <p>
+              A movie browsing app. Films sit in a moving carousel. You can
+              slide through them and open one to read more. Small app, built
+              for smooth motion.
+            </p>
+            <div class="proj-links">
+              <a class="plink" href="https://movie-carousel-eight.vercel.app" target="_blank" rel="noopener"><svg
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" />
+                </svg>Visit the site</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <article class="proj rv zoom tilt">
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="pill pill-live">Freelance · Backend</span><span class="pill">Healthcare · ABDM ·
+              FHIR</span><span class="pill">India</span>
+          </div>
+          <h3>Aarogya ID — Healthcare Interoperability Platform</h3>
+          <p class="role-line">
+            Freelance Backend Engineer · TypeScript · NestJS · MongoDB
+          </p>
+          <p>
+            A healthcare platform for
+            <strong>patient health records (PHR)</strong>, connected to
+            India's <strong>ABDM</strong> system. Patients use an
+            <strong>ABHA health ID</strong>, and records from different
+            providers are linked to it as <strong>care contexts</strong>. The
+            points below are only my work, from my Git history under
+            <strong>chaitanya005</strong>.
+          </p>
+          <div class="aar-stats" aria-label="My contribution in numbers, February to April 2025">
+            <div class="aar-stat">
+              <b><em>58</em></b><span>Authored commits, Feb–Apr 2025</span>
+            </div>
+            <div class="aar-stat">
+              <b><em>332</em></b><span>Files touched in that period</span>
+            </div>
+            <div class="aar-stat">
+              <b><em>19.8k</em></b><span>Lines added and removed, combined</span>
+            </div>
+            <div class="aar-stat">
+              <b><em>109</em></b><span>Files moved in one modularisation change</span>
+            </div>
+          </div>
+          <ul class="aar-points">
+            <li>
+              <strong>Care-context linking (M2):</strong> Patient discovery
+              and linking, plus HIP-initiated linking — with link tokens,
+              callbacks and SMS notifications.
+            </li>
+            <li>
+              <strong>Consent &amp; data exchange (M3):</strong> Consent
+              approve / deny / revoke, subscriptions, and fetch-and-display
+              health-information exchange with FHIR payloads.
+            </li>
+            <li>
+              <strong>Auth &amp; sessions:</strong> Session middleware that
+              checks sessions in MongoDB and refreshes the ABDM X-token before
+              it expires.
+            </li>
+            <li>
+              <strong>Profile &amp; notifications:</strong> Profile updates
+              with mobile / email OTP checks, and Firebase (FCM) push
+              notifications.
+            </li>
+            <li>
+              <strong>Back-end clean-up:</strong> Reorganised the NestJS back
+              end into M1 / M2 / M3 modules and standardised the FHIR schemas.
+            </li>
+          </ul>
+          <div class="tags" aria-label="Technologies used on Aarogya ID">
+            <span class="tag">TypeScript</span><span class="tag">NestJS</span><span class="tag">MongoDB</span><span
+              class="tag">Mongoose</span><span class="tag">REST APIs</span><span class="tag">Axios</span><span
+              class="tag">ABDM M1 / M2 / M3</span><span class="tag">FHIR</span><span class="tag">Firebase Admin /
+              FCM</span><span class="tag">JWT / Token lifecycle</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience">
+      <div class="sec-head rv">
+        <span class="sec-num">03</span>
+        <h2>Experience</h2>
+      </div>
+      <p class="sec-lede rv">My full work history, most recent first.</p>
+      <div class="timeline">
+        <div class="tl-item rv from-left">
+          <div class="tl-card">
+            <div class="tl-head">
+              <h3>Software Engineer II, then III</h3>
+              <span class="co">FactSet</span><span class="when">SE II · Mar 2024 – Oct 2025<br />SE III · Nov 2025 – Aug
+                2026<br />Hyderabad, India</span>
+            </div>
+            <p>
+              I worked on the Comparison Grid, Search Intelligence, and
+              financial document platforms. On the Comparison Grid, I changed
+              the existing Redis worker fleet — 200 processes — so that
+              auto-save was safe when a user duplicates another user's report.
+              I did not build that fleet from scratch. Also on the Comparison
+              Grid, I cut the bundle size by 30%, and page load went below 3
+              seconds. I tested grid workloads with k6: 50-cell workloads, 10
+              concurrent users, 20 iterations, with a 100% check-pass rate.
+            </p>
+            <div class="tags">
+              <span class="tag">Vue 3</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span
+                class="tag">C# / .NET</span><span class="tag">Redis</span><span class="tag">PostgreSQL</span><span
+                class="tag">REST</span><span class="tag">k6</span>
+            </div>
+          </div>
+        </div>
+        <div class="tl-item rv from-right">
+          <div class="tl-card">
+            <div class="tl-head">
+              <h3>Software Developer</h3>
+              <span class="co">IPVerse</span><span class="when">Sep 2023 – Jan 2024<br />Hyderabad, India</span>
+            </div>
+            <p>
+              Software development work in Hyderabad, between my Sedin role
+              and FactSet.
+            </p>
+          </div>
+        </div>
+        <div class="tl-item rv from-left">
+          <div class="tl-card">
+            <div class="tl-head">
+              <h3>Software Engineer</h3>
+              <span class="co">Sedin Technologies</span><span class="when">Nov 2021 – Sep 2023<br />Chennai,
+                India</span>
+            </div>
+            <p>
+              Front-end work with React, Redux and JavaScript, with Ruby on
+              Rails backends.
+            </p>
+            <div class="tags">
+              <span class="tag">React</span><span class="tag">Redux</span><span class="tag">JavaScript</span><span
+                class="tag">Ruby on Rails</span>
+            </div>
+          </div>
+        </div>
+        <div class="tl-item rv from-right">
+          <div class="tl-card">
+            <div class="tl-head">
+              <h3>Programmer Analyst Trainee</h3>
+              <span class="co">Cognizant</span><span class="when">Jun 2021 – Oct 2021<br />Chennai, India</span>
+            </div>
+            <p>My first role. Training in Big Data.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="sec-head rv">
+        <span class="sec-num">04</span>
+        <h2>Skills</h2>
+      </div>
+      <p class="sec-lede rv">The tools I use, grouped by area.</p>
+      <div class="skill-groups">
+        <div class="skill-group rv from-left">
+          <h3>Languages and front end</h3>
+          <div class="tags">
+            <span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">C#</span><span
+              class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Vue 3</span><span
+              class="tag">React</span><span class="tag">Next.js</span><span class="tag">Redux</span><span
+              class="tag">Redux Toolkit</span><span class="tag">Vite</span>
+          </div>
+        </div>
+        <div class="skill-group rv from-right">
+          <h3>Backend and data</h3>
+          <div class="tags">
+            <span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">Express.js</span><span
+              class="tag">REST APIs</span><span class="tag">Distributed Systems</span><span class="tag">Background
+              Workers</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span
+              class="tag">Mongoose</span><span class="tag">Redis</span><span class="tag">BullMQ</span>
+          </div>
+        </div>
+        <div class="skill-group rv from-left">
+          <h3>Cloud and testing</h3>
+          <div class="tags">
+            <span class="tag">AWS EC2</span><span class="tag">Amazon S3</span><span class="tag">Amazon Route
+              53</span><span class="tag">Heroku</span><span class="tag">k6</span><span class="tag">Vitest</span><span
+              class="tag">Git</span><span class="tag">GitHub</span><span class="tag">GitHub Actions</span><span
+              class="tag">Swagger / OpenAPI</span>
+          </div>
+        </div>
+        <div class="skill-group rv from-right">
+          <h3>AI and machine learning</h3>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">LoRA Fine-Tuning</span><span class="tag">LLM
+              Evaluation</span><span class="tag">Bayesian Decision-Making</span><span class="tag">Agentic AI</span><span
+              class="tag">Tinker</span>
+          </div>
+        </div>
+      </div>
+      <div class="skills-marquee rv" aria-label="Skills at a glance">
+        <div class="marquee-track" id="marquee">
+          <span>React</span><span>Vue
+            3</span><span>TypeScript</span><span>JavaScript</span><span>Node.js</span><span>Next.js</span><span>Python</span><span>PostgreSQL</span><span>Redis</span><span>LLMs
+            and Agents</span><span>LoRA Fine-tuning</span><span>RAG</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements">
+      <div class="sec-head rv">
+        <span class="sec-num">05</span>
+        <h2>Achievements</h2>
+      </div>
+      <p class="sec-lede rv">Two hackathon wins.</p>
+      <div class="ach-grid">
+        <div class="ach-card rv zoom tilt">
+          <span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              aria-hidden="true">
+              <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z" />
+              <path d="M7 6H4a1 1 0 0 0-1 1c0 2 1.6 3.5 4 3.5M17 6h3a1 1 0 0 1 1 1c0 2-1.6 3.5-4 3.5" />
+            </svg></span><span class="place">1ST PLACE</span>
+          <h3>Square: Build What's Possible Hackathon</h3>
+          <p>Won Most Creative Use Case for the Invoices API.</p>
+        </div>
+        <div class="ach-card rv zoom rv-d1 tilt">
+          <span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              aria-hidden="true">
+              <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z" />
+              <path d="M7 6H4a1 1 0 0 0-1 1c0 2 1.6 3.5 4 3.5M17 6h3a1 1 0 0 1 1 1c0 2-1.6 3.5-4 3.5" />
+            </svg></span><span class="place">1ST PLACE</span>
+          <h3>Hack the Inevitable: Bridging Mass Adoption</h3>
+          <p>
+            Won Best Solution for Interoperability. The award was 25,000 LUXE
+            NFT in the North Division.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="sec-head rv">
+        <span class="sec-num">06</span>
+        <h2>Education</h2>
+      </div>
+      <p class="sec-lede rv">My degrees, most recent first.</p>
+      <div class="edu-list">
+        <div class="edu-card rv from-left">
+          <h3>University of Hertfordshire</h3>
+          <span class="when">Sep 2026 – Oct 2027</span><span class="deg">MSc Artificial Intelligence and Robotics</span>
+        </div>
+        <div class="edu-card rv from-right">
+          <h3>Sathyabama University</h3>
+          <span class="when">Aug 2017 – May 2021</span><span class="deg">B.E. / B.Tech, Computer Science and
+            Engineering</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="now">
+      <div class="sec-head rv">
+        <span class="sec-num">07</span>
+        <h2>What I am doing now</h2>
+      </div>
+      <p class="sec-lede rv">My degree fills my time at the moment.</p>
+      <div class="now-grid">
+        <div class="now-card rv zoom">
+          <span class="k">STUDY · SEP 2026 – SEP 2027</span>
+          <h3>MSc AI and Robotics</h3>
+          <p>
+            I am studying at the University of Hertfordshire. I left my job at
+            FactSet to do this degree. I want to move my career towards AI
+            engineering.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section id="contact" class="wrap" style="padding-bottom: 10px; margin-top: 1.6em">
+    <div class="sec-head rv">
+      <span class="sec-num">08</span>
+      <h2>Contact</h2>
+    </div>
+    <p class="sec-lede rv">
+      I am open to freelance web projects, and to software and AI roles after
+      my MSc. Please get in touch.
+    </p>
+    <div class="contact-grid">
+      <a class="contact-row rv from-left" href="mailto:muvvalachaitanya05@gmail.com"><svg viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="m3 7 9 6 9-6" />
+        </svg><span><small>Email</small><b>muvvalachaitanya05@gmail.com</b></span></a>
+      <a class="contact-row rv from-right" href="tel:+447401877088"><svg viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+          <path
+            d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" />
+        </svg><span><small>Phone</small><b>+44 7401 877088</b></span></a>
+      <div class="contact-row rv from-left">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z" />
+          <circle cx="12" cy="10" r="3" />
+        </svg><span><small>Location</small><b>London, UK</b></span>
+      </div>
+      <a class="contact-row rv from-right" href="https://github.com/chaitanya005" target="_blank" rel="noopener"><svg
+          viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path
+            d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.27.35.66 1.05 0 1.07-.01 2.42 0 1.09.01 1.09 2.16 0 1.55.01 1.05.7 1.16A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+        </svg><span><small>GitHub</small><b>github.com/chaitanya005</b></span></a>
+      <a class="contact-row rv from-left" href="https://www.linkedin.com/in/chaitanyamuvvala" target="_blank"
+        rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path
+            d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z" />
+        </svg><span><small>LinkedIn</small><b>linkedin.com/in/chaitanyamuvvala</b></span></a>
+      <a class="contact-row rv from-right" href="assets/chaitanya-muvvala-cv.pdf" download><svg viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+          <path d="M12 3v12m0 0 4-4m-4 4-4-4" />
+          <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+        </svg><span><small>CV</small><b>Download my CV (PDF)</b></span></a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-in">
+      <p class="foot-small">Chaitanya Muvvala · London, United Kingdom</p>
+    </div>
+  </footer>
+  <button id="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
