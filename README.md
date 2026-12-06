@@ -1,14 +1,4 @@
-# Chaitanya Muvvala — Freelance Portfolio (Wild)
-
-The wild, heavily animated version of Chaitanya Muvvala's one-page
-freelance portfolio. Same content as the clean portfolio, nothing else changed —
-only the motion is crazier.
-
-This is the freelance version, for freelance and creative clients.
-Its Download CV button serves the freelance resume
-(Chaitanya Muvvala Resume Freelance, 3 pages, with the expanded
-Spontstore section). Do not use this repo for normal job or part-time
-applications — the clean portfolio repo is for those.
+# Chaitanya Muvvala - Freelance Portfolio
 
 A one-page freelance portfolio website for Chaitanya Muvvala, Software Engineer
 (React, Vue, TypeScript, Node.js, and AI).
@@ -28,9 +18,7 @@ seven projects in this order:
 Then Experience, Skills, Achievements, Education, and Contact, with a
 Download CV button.
 
-Wild features, on top of the clean version: a particle canvas and
-moving grid in the hero, letter-by-letter name entrance, floating
-stickers and drifting colour blobs, a cursor glow, a rainbow
+A particle canvas and moving grid in the hero, letter-by-letter name entrance, floating stickers and drifting colour blobs, a cursor glow, a rainbow
 scroll-progress bar, a tilted skills ticker, magnetic buttons with
 confetti bursts, 3D-tilting project cards with a light that follows
 the mouse, cards flying in from the left, right and zoom, popping
@@ -65,7 +53,7 @@ npx serve .
 ├── index.html                  # Page content, in order. Edit text/links here.
 ├── assets/
 │   ├── css/
-│   │   └── style.css           # All styles, light + dark theme, wild animations
+│   │   └── style.css           # All styles, light + dark theme
 │   ├── js/
 │   │   └── main.js             # Theme switch, counters, typer, reveal
 │   │                           # animations, particle canvas, cursor glow,
